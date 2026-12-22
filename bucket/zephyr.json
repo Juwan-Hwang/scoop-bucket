@@ -1,15 +1,15 @@
 {
-  "version": "untagged-d3f37cc3a6349445decf",
+  "version": "2.6.4",
   "description": "A modern, lightweight Mihomo GUI client built with Rust and Tauri v2",
   "homepage": "https://github.com/Juwan-Hwang/Zephyr",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Juwan-Hwang/Zephyr/releases/download/vuntagged-d3f37cc3a6349445decf/Zephyr_x64-portable.zip",
+      "url": "https://github.com/Juwan-Hwang/Zephyr/releases/download/v2.6.4/Zephyr_x64-portable.zip",
       "hash": "4ccb98ae918488d847ffb205f0fdf8f4030a4c97c8931d7f6acaea454240fe59"
     },
     "arm64": {
-      "url": "https://github.com/Juwan-Hwang/Zephyr/releases/download/vuntagged-d3f37cc3a6349445decf/Zephyr_arm64-portable.zip",
+      "url": "https://github.com/Juwan-Hwang/Zephyr/releases/download/v2.6.4/Zephyr_arm64-portable.zip",
       "hash": "fbdcf20bc2ba933b311c6aec6792c0af736323929a8a96e7692d962679f6a914"
     }
   },
